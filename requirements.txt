@@ -1,0 +1,12 @@
+# Runtime dependencies for serving the API.
+# torch is deliberately absent: CTranslate2 inference does not need it.
+# Model conversion needs it, see requirements-convert.txt.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+ctranslate2==4.5.0
+transformers==4.47.1
+sentencepiece==0.2.0
+sacremoses==0.1.1
+langdetect==1.0.9
+pydantic==2.10.4
+orjson==3.10.13

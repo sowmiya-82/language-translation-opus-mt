@@ -1,0 +1,12 @@
+{
+  "parcel": "shipment",
+  "package": "shipment",
+  "consignment": "shipment",
+  "expected delivery date": "ETA",
+  "estimated delivery date": "ETA",
+  "distribution center": "hub",
+  "sorting center": "hub",
+  "storage center": "warehouse",
+  "fulfillment center": "warehouse",
+  "HP": "SHP"
+}

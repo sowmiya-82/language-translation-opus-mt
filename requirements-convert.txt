@@ -1,0 +1,5 @@
+# Extra dependencies for scripts/convert_models.py only.
+# Install alongside requirements.txt when converting models:
+#   pip install -r requirements.txt -r requirements-convert.txt
+-r requirements.txt
+torch==2.5.1
