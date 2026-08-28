@@ -331,18 +331,3 @@ translation_gateway/
 └── app.py                    # app factory, middleware, lifespan
 ```
 
----
-
-## Migrating from the logistics-only version
-
-The old `POST /translate` with `{"query": "..."}` still works and still returns
-`translation_time_ms`. Three things changed:
-
-- `source_language` is now an ISO code (`"de"`); the old display name moved to
-  `source_language_name` (`"German"`).
-- Logistics term substitution is opt-in via `TRANSLATION_GLOSSARY_PATH`.
-- `query_token_length` was renamed `source_token_count`.
-
-Language coverage is no longer fixed at German, Hindi and Arabic — convert whichever
-models you need. `python scripts/convert_models.py --preset legacy` reproduces the
-original three.
